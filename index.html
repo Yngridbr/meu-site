@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<div class="gallery">
+<img src="https://picsum.photos/seed/sketch1/600/400" alt="Estudo de formas"/>
+<img src="https://picsum.photos/seed/sketch2/600/400" alt="Retrato em grafite"/>
+<img src="https://picsum.photos/seed/sketch3/600/400" alt="Natureza morta"/>
+</div>
+</div>
+</section>
+
+
+<!-- Contato -->
+<section id="contato">
+<div class="container grid cols-2">
+<div class="card">
+<h2>Sobre o projeto</h2>
+<p class="lead">Este template é livre para você editar e publicar.</p>
+</div>
+<div class="card">
+<h2>Fale comigo</h2>
+<form onsubmit="event.preventDefault(); sendMessage();">
+<label>Seu nome<br>
+<input required name="nome" placeholder="Ex.: Maria Silva" />
+</label><br><br>
+<label>E‑mail<br>
+<input required type="email" name="email" placeholder="voce@email.com" />
+</label><br><br>
+<label>Mensagem<br>
+<textarea required name="mensagem" rows="4" placeholder="Conte sua ideia"></textarea>
+</label><br><br>
+<button class="cta" type="submit">Enviar</button>
+</form>
+</div>
+</div>
+</section>
+
+
+<footer>
+<div class="container">
+<p class="small">© <span id="year"></span> Desenhos.dev — Feito com HTML & CSS puro</p>
+</div>
+</footer>
+
+
+<button class="float" onclick="scrollToTop()">▲ Topo</button>
+
+
+<script src="script.js"></script>
+</body>
+</html>
